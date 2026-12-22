@@ -1,7 +1,8 @@
 overrides:
   form-data: ^4.0.4
   chai-string>chai: ^6.0.1
-  glob: ^9.3.5
+  cross-spawn: 7.1.1
+  glob: 14.0.6
   rimraf: ^3.0.2
   '@humanfs/node': 0.16.8
   ajv: 6.14.0
@@ -10,7 +11,10 @@ overrides:
   flatted: 3.4.2
   js-yaml: 4.3.2
   diff: 8.0.3
+  'minimatch@^10': 11.0.10
   'minimatch@^3': 3.1.4
-  'minimatch@^9': 9.0.7
+  'minimatch@^11': 11.0.10
   picomatch: 4.0.4
+  'semver@^6': 6.3.2
+  'semver@^7': 7.8.6
   serialize-javascript: 7.1.3
